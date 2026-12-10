@@ -6,7 +6,7 @@ import {
   useSpring,
 } from "motion/react";
 import { ArrowDown, ArrowUpRight } from "@phosphor-icons/react";
-import { allLinks, profile } from "../data";
+import { profile } from "../data";
 import { OrbitSystem } from "./OrbitSystem";
 
 const RotatingLine = memo(function RotatingLine() {
@@ -198,25 +198,6 @@ export function Hero({
         <div className="relative flex items-center justify-center lg:justify-end">
           <OrbitSystem hoveredId={hoveredId} onHover={onHover} />
         </div>
-      </div>
-
-      <div className="relative mx-auto flex w-full max-w-[1500px] items-center justify-between gap-4 border-t border-ink/10 px-5 py-4 md:px-8">
-        <span className="meta-label tabular whitespace-nowrap text-muted">{profile.coordinates}</span>
-        <a
-          href="#index"
-          className="group hidden items-center gap-2 text-muted transition-colors duration-300 hover:text-ink sm:flex"
-        >
-          <span className="meta-label">Scroll to the ledger</span>
-          <ArrowDown
-            size={13}
-            weight="light"
-            className="bob transition-transform duration-300 group-hover:translate-y-0.5"
-            aria-hidden="true"
-          />
-        </a>
-        <span className="meta-label tabular whitespace-nowrap text-muted">
-          {String(allLinks.length).padStart(2, "0")} destinations
-        </span>
       </div>
     </section>
   );

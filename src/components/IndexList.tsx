@@ -166,13 +166,12 @@ export function IndexList({
       aria-labelledby="index-title"
       className="relative border-b border-ink/10"
     >
-      <div className="mx-auto w-full max-w-[1500px] px-5 pb-16 pt-16 md:px-8 md:pb-24 md:pt-24">
+      <div className="mx-auto w-full max-w-[1500px] px-5 pb-16 pt-8 md:px-8 md:pb-24 md:pt-12">
         <div className="flex flex-col gap-8 border-b border-ink/10 pb-7 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
           <div>
             <div className="flex items-center gap-3">
               <span className="meta-label text-signal">01</span>
               <span className="meta-label text-muted">The index</span>
-              <span className="h-px w-10 bg-ink/20" aria-hidden="true" />
               <span className="meta-label tabular text-muted">{pad(total)} entries</span>
             </div>
             <h2

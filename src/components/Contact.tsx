@@ -142,10 +142,7 @@ export function Contact() {
                   id="contact-title"
                   className="display text-[clamp(2.9rem,7vw,5.8rem)] leading-[0.86] tracking-[-0.04em]"
                 >
-                  Say
-                  <br />
-                  <span className="brand-gradient-text">hello</span>
-                  <span className="text-signal">.</span>
+                  Say hello<span className="text-signal">.</span>
                 </h2>
 
                 <p className="mt-6 max-w-[34ch] text-[14px] leading-[1.65] text-body">
